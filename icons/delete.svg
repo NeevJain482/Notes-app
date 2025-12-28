@@ -1,0 +1,20 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-label="Trash can icon" role="img">
+  <defs>
+    <mask id="slit-mask">
+      <!-- Full body in white (visible) -->
+      <rect x="28" y="40" width="72" height="72" fill="white"/>
+      <!-- Slits in black (transparent) -->
+      <rect x="44" y="52" width="6" height="48" fill="black" rx="3"/>
+      <rect x="61" y="52" width="6" height="48" fill="black" rx="3"/>
+      <rect x="78" y="52" width="6" height="48" fill="black" rx="3"/>
+    </mask>
+  </defs>
+
+  <!-- Lid -->
+  <rect x="24" y="22" width="80" height="12" rx="6" fill="#000"/>
+  <!-- Handle -->
+  <rect x="52" y="12" width="24" height="10" rx="5" fill="#000"/>
+
+  <!-- Body with transparent slits -->
+  <rect x="28" y="40" width="72" height="72" fill="#000" mask="url(#slit-mask)" rx="4"/>
+</svg>

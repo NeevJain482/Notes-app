@@ -6,38 +6,80 @@
     Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
 }
 
-#container{
-    width: 100%;
-    height: 100vh;
-    display: grid;
-    grid-template-columns: 300px 1fr;
+#container {
+  width: 100%;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 320px 1fr;
 }
 
-#left-container{
-    width: 100%;
-    border: 1px solid black;
-    margin: 4px;
-    padding: 16px 10px;
-    border-radius: 5px;
-    box-shadow: 1px 1px 5px rgba(0, 0, 0,0.3);
+#left-container {
+  width: 100%;
+  border: 1px solid black;
+  margin: 4px;
+  padding: 16px 10px;
+  border-radius: 5px;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
 }
 
-h1{
-    font-size: 22px;
-    text-align: center;
+#right-container {
+  padding: 15px;
 }
-#topic-input{
-    padding: 3px;
+
+h1 {
+  font-size: 22px;
+  text-align: center;
 }
-#notes-textarea{
-    resize: none;
+#topic-input {
+  padding: 3px;
 }
-#submit-btn{
-    border: 1px solid black;
-    padding: 3px 6px;
-    border-radius: 2px;
+#notes-textarea {
+  resize: none;
 }
-label{
-    display: inline-block;
-    margin: 5px 0;
+#submit-btn {
+  border: 1px solid black;
+  padding: 3px 6px;
+  border-radius: 2px;
+}
+label {
+  display: inline-block;
+  margin: 5px 0;
+}
+
+/* Card */
+
+.card {
+  position: relative;
+  border: 1px solid black;
+  padding: 5px 8px;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.15);
+}
+
+.topic{
+    padding-bottom: 3px;
+    margin-bottom: 3px;
+    border-bottom: 1px solid rgb(157, 157, 157);
+}
+
+.delete-btn {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  background-color: transparent;
+  border: 1px solid black;
+  border-radius: 3px;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.2);
+}
+
+.delete-btn:hover {
+  transition: 0.2s;
+  background-color: rgb(222, 222, 222);
+}
+.delete-btn:active {
+  transition: 0.2s;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.2);
+}
+
+.delete-btn img {
+  width: 18px;
 }
