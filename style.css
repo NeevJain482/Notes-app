@@ -14,7 +14,6 @@
 }
 
 #left-container {
-  width: 100%;
   border: 1px solid black;
   margin: 4px;
   padding: 16px 10px;
@@ -35,15 +34,20 @@ h1 {
 }
 #notes-textarea {
   resize: none;
+  padding: 5px;
 }
 #submit-btn {
   border: 1px solid black;
   padding: 3px 6px;
   border-radius: 2px;
 }
+#submit-btn:hover {
+  background-color: rgb(211, 211, 211);
+}
 label {
   display: inline-block;
   margin: 5px 0;
+  cursor: pointer;
 }
 
 /* Card */
@@ -53,6 +57,7 @@ label {
   border: 1px solid black;
   padding: 5px 8px;
   box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.15);
+  margin: 5px;
 }
 
 .topic{
