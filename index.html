@@ -1,11 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Notes</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <div id="upper-container">
+      <div id="left-container">
+        <h1>Write your notes here</h1>
+        <form>
+          <label for="topic-input">Topic</label><br />
+          <input id="topic-input" type="text" placeholder="Enter your topic" /><br />
+
+          <label for="notes-textarea">Note</label><br>
+          <textarea id="notes-textarea"></textarea><br>
+
+          <button type="button">Submit</button>
+        </form>
+      </div>
+      <div id="right-container"></div>
+      <template id="template">
+        <div class="card">
+            <h2>Topic</h2>
+            <p>Note</p>
+        </div>
+      </template>
+    </div>
+  </body>
 </html>
